@@ -1,0 +1,941 @@
+........................................................................ [  2%]
+........................................................................ [  5%]
+........................................................................ [  8%]
+........................................................................ [ 10%]
+..................................................x..................... [ 13%]
+........................................................................ [ 16%]
+........................................................................ [ 18%]
+........................................................................ [ 21%]
+........................................................................ [ 24%]
+........................................................................ [ 27%]
+........................................................................ [ 29%]
+........................................................................ [ 32%]
+........................................................................ [ 35%]
+........................................................................ [ 37%]
+........................................................................ [ 40%]
+........................................................................ [ 43%]
+........................................................................ [ 46%]
+........................................................................ [ 48%]
+........................................................................ [ 51%]
+........................................................................ [ 54%]
+........................................................................ [ 56%]
+................................................................FFFFF.F. [ 59%]
+.F.FFFFFFFFFFFFFFFFFFFF.....FFFFFFFFF.FFFFFF...F........................ [ 62%]
+..........................................................ssssssssssssss [ 65%]
+sssssss..................ss............................................. [ 67%]
+........................................................................ [ 70%]
+........................................................................ [ 73%]
+.......................................................s................ [ 75%]
+........................................................................ [ 78%]
+...........FFF...FFF...FFF...FFF...FFF...............FFF...FFF...FFF.... [ 81%]
+........................................................................ [ 84%]
+........................................................................ [ 86%]
+........................................................................ [ 89%]
+........................................................................ [ 92%]
+........................................................................ [ 94%]
+........................................................................ [ 97%]
+.............................................................            [100%]
+=================================== FAILURES ===================================
+_________________________________ test_command _________________________________
+tests/test_shell_completion.py:35: in test_command
+    assert _get_words(cli, [], "") == []
+           ^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+__________________________________ test_group __________________________________
+tests/test_shell_completion.py:45: in test_group
+    assert _get_words(cli, [], "") == ["x", "y"]
+           ^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+______________________ test_nested_group[args0--expect0] _______________________
+tests/test_shell_completion.py:76: in test_nested_group
+    assert _get_words(cli, args, word) == expect
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+______________________ test_nested_group[args1--expect1] _______________________
+tests/test_shell_completion.py:76: in test_nested_group
+    assert _get_words(cli, args, word) == expect
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+______________________ test_nested_group[args2--expect2] _______________________
+tests/test_shell_completion.py:76: in test_nested_group
+    assert _get_words(cli, args, word) == expect
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+______________________ test_nested_group[args4--expect4] _______________________
+tests/test_shell_completion.py:76: in test_nested_group
+    assert _get_words(cli, args, word) == expect
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+_________________________________ test_chained _________________________________
+tests/test_shell_completion.py:99: in test_chained
+    assert _get_words(cli, [], "") == ["get", "set", "start"]
+           ^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+_____________________________ test_argument_order ______________________________
+tests/test_shell_completion.py:124: in test_argument_order
+    assert _get_words(cli, [], "") == []
+           ^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+____________________________ test_argument_default _____________________________
+tests/test_shell_completion.py:140: in test_argument_default
+    assert _get_words(cli, [], "") == ["a"]
+           ^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+_______________________________ test_type_choice _______________________________
+tests/test_shell_completion.py:148: in test_type_choice
+    assert _get_words(cli, ["-c"], "") == ["a1", "a2", "b"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+________________________ test_choice_special_characters ________________________
+tests/test_shell_completion.py:155: in test_choice_special_characters
+    assert _get_words(cli, ["-c"], "") == ["!1", "!2", "+3"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+________________________ test_choice_conflicting_prefix ________________________
+tests/test_shell_completion.py:168: in test_choice_conflicting_prefix
+    assert _get_words(cli, ["-c"], "") == ["!1", "!2", "+3"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+______________________________ test_option_count _______________________________
+tests/test_shell_completion.py:174: in test_option_count
+    assert _get_words(cli, ["-c"], "") == []
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+_____________________________ test_option_optional _____________________________
+tests/test_shell_completion.py:187: in test_option_optional
+    assert _get_words(cli, ["--name"], "") == []
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+_________________________ test_path_types[type0-file] __________________________
+tests/test_shell_completion.py:198: in test_path_types
+    out = _get_completions(cli, ["-f"], "ab")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+_________________________ test_path_types[type1-file] __________________________
+tests/test_shell_completion.py:198: in test_path_types
+    out = _get_completions(cli, ["-f"], "ab")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+__________________________ test_path_types[type2-dir] __________________________
+tests/test_shell_completion.py:198: in test_path_types
+    out = _get_completions(cli, ["-f"], "ab")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+______________________________ test_absolute_path ______________________________
+tests/test_shell_completion.py:207: in test_absolute_path
+    out = _get_completions(cli, ["-f"], "/ab")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+_______________________________ test_option_flag _______________________________
+tests/test_shell_completion.py:224: in test_option_flag
+    assert _get_words(cli, ["--on"], "a") == ["a1", "a2"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+______________________ test_flag_option_with_nargs_option ______________________
+tests/test_shell_completion.py:237: in test_flag_option_with_nargs_option
+    assert _get_words(cli, ["a1", "--flag", "-c"], "") == ["p", "q"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+______________________________ test_option_custom ______________________________
+tests/test_shell_completion.py:252: in test_option_custom
+    assert _get_words(cli, ["a", "b"], "") == [""]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+_____________________________ test_option_multiple _____________________________
+tests/test_shell_completion.py:261: in test_option_multiple
+    assert _get_words(cli, ["-m"], "") == ["a", "b"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+______________________________ test_option_nargs _______________________________
+tests/test_shell_completion.py:270: in test_option_nargs
+    assert _get_words(cli, ["-c"], "") == ["a", "b"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+_____________________________ test_argument_nargs ______________________________
+tests/test_shell_completion.py:284: in test_argument_nargs
+    assert _get_words(cli, [], "") == ["a", "b"]
+           ^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+_______________________________ test_double_dash _______________________________
+tests/test_shell_completion.py:304: in test_double_dash
+    assert _get_words(cli, [], "") == ["name", "--", "-o", "--opt"]
+           ^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+_________________________________ test_hidden __________________________________
+tests/test_shell_completion.py:323: in test_hidden
+    assert "hidden" not in _get_words(cli, [], "")
+                           ^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+___________________________ test_add_different_name ____________________________
+tests/test_shell_completion.py:331: in test_add_different_name
+    words = _get_words(cli, [], "")
+            ^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+_______________ test_full_complete[bash-env0-plain,a\nplain,b\n] _______________
+tests/test_shell_completion.py:391: in test_full_complete
+    assert result.output == expect
+E   AssertionError: assert '' == 'plain,a\nplain,b\n'
+E     
+E     - plain,a
+E     - plain,b
+___________________ test_full_complete[bash-env1-plain,b\n] ____________________
+tests/test_shell_completion.py:391: in test_full_complete
+    assert result.output == expect
+E   AssertionError: assert '' == 'plain,b\n'
+E     
+E     - plain,b
+__________ test_full_complete[zsh-env2-plain\na\n_\nplain\nb\nbee\n] ___________
+tests/test_shell_completion.py:391: in test_full_complete
+    assert result.output == expect
+E   AssertionError: assert '' == 'plain\na\n_\nplain\nb\nbee\n'
+E     
+E     - plain
+E     - a
+E     - _
+E     - plain
+E     - b
+E     - bee
+_________________ test_full_complete[zsh-env3-plain\nb\nbee\n] _________________
+tests/test_shell_completion.py:391: in test_full_complete
+    assert result.output == expect
+E   AssertionError: assert '' == 'plain\nb\nbee\n'
+E     
+E     - plain
+E     - b
+E     - bee
+____________ test_full_complete[fish-env4-plain,a\nplain,b\tbee\n] _____________
+tests/test_shell_completion.py:391: in test_full_complete
+    assert result.output == expect
+E   AssertionError: assert '' == 'plain,a\nplain,b\tbee\n'
+E     
+E     - plain,a
+E     - plain,b	bee
+_________________ test_full_complete[fish-env5-plain,b\tbee\n] _________________
+tests/test_shell_completion.py:391: in test_full_complete
+    assert result.output == expect
+E   AssertionError: assert '' == 'plain,b\tbee\n'
+E     
+E     - plain,b	bee
+_________________ test_full_complete[fish-env6-plain,b\tbee\n] _________________
+tests/test_shell_completion.py:391: in test_full_complete
+    assert result.output == expect
+E   AssertionError: assert '' == 'plain,b\tbee\n'
+E     
+E     - plain,b	bee
+_______ test_full_complete[powershell-env7-plain\na\n_\nplain\nb\nbee\n] _______
+tests/test_shell_completion.py:391: in test_full_complete
+    assert result.output == expect
+E   AssertionError: assert '' == 'plain\na\n_\nplain\nb\nbee\n'
+E     
+E     - plain
+E     - a
+E     - _
+E     - plain
+E     - b
+E     - bee
+_____________ test_full_complete[powershell-env8-plain\nb\nbee\n] ______________
+tests/test_shell_completion.py:391: in test_full_complete
+    assert result.output == expect
+E   AssertionError: assert '' == 'plain\nb\nbee\n'
+E     
+E     - plain
+E     - b
+E     - bee
+_ test_zsh_full_complete_with_colons[env0-plain\na\n_\nplain\nb\nbee\nplain\nc\\:d\ncee:dee\nplain\nc:e\n_\n] _
+tests/test_shell_completion.py:478: in test_zsh_full_complete_with_colons
+    assert result.output == expect
+E   AssertionError: assert '' == 'plain\na\n_\...ain\nc:e\n_\n'
+E     
+E     - plain
+E     - a
+E     - _
+E     - plain
+E     - b
+E     - bee...
+E     
+E     ...Full output truncated, use '-vv' to show
+_ test_zsh_full_complete_with_colons[env1-plain\nc\\:d\ncee:dee\nplain\nc:e\n_\n] _
+tests/test_shell_completion.py:478: in test_zsh_full_complete_with_colons
+    assert result.output == expect
+E   AssertionError: assert '' == 'plain\nc\\:d...ain\nc:e\n_\n'
+E     
+E     - plain
+E     - c\:d
+E     - cee:dee
+E     - plain
+E     - c:e
+E     - _
+_ test_zsh_full_complete_with_colons[env2-plain\nc\\:d\ncee:dee\nplain\nc:e\n_\n] _
+tests/test_shell_completion.py:478: in test_zsh_full_complete_with_colons
+    assert result.output == expect
+E   AssertionError: assert '' == 'plain\nc\\:d...ain\nc:e\n_\n'
+E     
+E     - plain
+E     - c\:d
+E     - cee:dee
+E     - plain
+E     - c:e
+E     - _
+____________________________ test_context_settings _____________________________
+tests/test_shell_completion.py:492: in test_context_settings
+    assert result.output == "plain,a\nplain,b\n"
+E   AssertionError: assert '' == 'plain,a\nplain,b\n'
+E     
+E     - plain,a
+E     - plain,b
+__________________ test_choice_case_sensitive[False-expect0] ___________________
+tests/test_shell_completion.py:502: in test_choice_case_sensitive
+    completions = _get_words(cli, ["-a"], "a")
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+___________________ test_choice_case_sensitive[True-expect1] ___________________
+tests/test_shell_completion.py:502: in test_choice_case_sensitive
+    completions = _get_words(cli, ["-a"], "a")
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:30: in _get_words
+    return [c.value for c in _get_completions(cli, args, incomplete)]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+______________________________ test_files_closed _______________________________
+tests/test_shell_completion.py:595: in test_files_closed
+    _get_completions(cli, args=[], incomplete="")
+tests/test_shell_completion.py:26: in _get_completions
+    return comp.get_completions(args, incomplete)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:364: in get_completions
+    obj, incomplete = _resolve_incomplete(ctx, args, incomplete)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:769: in _resolve_incomplete
+    if _is_incomplete_option(ctx, args, param):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/shell_completion.py:672: in _is_incomplete_option
+    raise NotImplementedError("_is_incomplete_option has been removed; implement it")
+E   NotImplementedError: _is_incomplete_option has been removed; implement it
+_______________________ test_echo_via_pager[test0-less] ________________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Plain string argument'
+E   assert '' == 'just text\n'
+E     
+E     - just text
+_______________________ test_echo_via_pager[test0- less] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Plain string argument'
+E   assert '' == 'just text\n'
+E     
+E     - just text
+______________________ test_echo_via_pager[test0- less ] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Plain string argument'
+E   assert '' == 'just text\n'
+E     
+E     - just text
+_______________________ test_echo_via_pager[test1-less] ________________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Iterable argument'
+E   assert '' == 'iterable\n'
+E     
+E     - iterable
+_______________________ test_echo_via_pager[test1- less] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Iterable argument'
+E   assert '' == 'iterable\n'
+E     
+E     - iterable
+______________________ test_echo_via_pager[test1- less ] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Iterable argument'
+E   assert '' == 'iterable\n'
+E     
+E     - iterable
+_______________________ test_echo_via_pager[test2-less] ________________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Generator function argument'
+E   assert '' == 'abcabc\n'
+E     
+E     - abcabc
+_______________________ test_echo_via_pager[test2- less] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Generator function argument'
+E   assert '' == 'abcabc\n'
+E     
+E     - abcabc
+______________________ test_echo_via_pager[test2- less ] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Generator function argument'
+E   assert '' == 'abcabc\n'
+E     
+E     - abcabc
+_______________________ test_echo_via_pager[test3-less] ________________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'String generator argument'
+E   assert '' == 'abcabc\n'
+E     
+E     - abcabc
+_______________________ test_echo_via_pager[test3- less] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'String generator argument'
+E   assert '' == 'abcabc\n'
+E     
+E     - abcabc
+______________________ test_echo_via_pager[test3- less ] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'String generator argument'
+E   assert '' == 'abcabc\n'
+E     
+E     - abcabc
+_______________________ test_echo_via_pager[test4-less] ________________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Number generator expression argument'
+E   assert '' == '012345\n'
+E     
+E     - 012345
+_______________________ test_echo_via_pager[test4- less] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Number generator expression argument'
+E   assert '' == '012345\n'
+E     
+E     - 012345
+______________________ test_echo_via_pager[test4- less ] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Number generator expression argument'
+E   assert '' == '012345\n'
+E     
+E     - 012345
+_______________________ test_echo_via_pager[test7-less] ________________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Keyboard interrupt should not terminate the pager'
+E   assert '' == 'output_befor...ard_interrupt'
+E     
+E     - output_before_keyboard_interrupt
+_______________________ test_echo_via_pager[test7- less] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Keyboard interrupt should not terminate the pager'
+E   assert '' == 'output_befor...ard_interrupt'
+E     
+E     - output_before_keyboard_interrupt
+______________________ test_echo_via_pager[test7- less ] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Keyboard interrupt should not terminate the pager'
+E   assert '' == 'output_befor...ard_interrupt'
+E     
+E     - output_before_keyboard_interrupt
+_______________________ test_echo_via_pager[test8-less] ________________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Writing to stdout during generator execution'
+E   assert '' == 'testtest\n'
+E     
+E     - testtest
+_______________________ test_echo_via_pager[test8- less] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Writing to stdout during generator execution'
+E   assert '' == 'testtest\n'
+E     
+E     - testtest
+______________________ test_echo_via_pager[test8- less ] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Writing to stdout during generator execution'
+E   assert '' == 'testtest\n'
+E     
+E     - testtest
+_______________________ test_echo_via_pager[test9-less] ________________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Writing to stderr during generator execution'
+E   assert '' == 'testtest\n'
+E     
+E     - testtest
+_______________________ test_echo_via_pager[test9- less] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Writing to stderr during generator execution'
+E   assert '' == 'testtest\n'
+E     
+E     - testtest
+______________________ test_echo_via_pager[test9- less ] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Writing to stderr during generator execution'
+E   assert '' == 'testtest\n'
+E     
+E     - testtest
+=========================== short test summary info ============================
+FAILED tests/test_shell_completion.py::test_command - NotImplementedError: _i...
+FAILED tests/test_shell_completion.py::test_group - NotImplementedError: _is_...
+FAILED tests/test_shell_completion.py::test_nested_group[args0--expect0] - No...
+FAILED tests/test_shell_completion.py::test_nested_group[args1--expect1] - No...
+FAILED tests/test_shell_completion.py::test_nested_group[args2--expect2] - No...
+FAILED tests/test_shell_completion.py::test_nested_group[args4--expect4] - No...
+FAILED tests/test_shell_completion.py::test_chained - NotImplementedError: _i...
+FAILED tests/test_shell_completion.py::test_argument_order - NotImplementedEr...
+FAILED tests/test_shell_completion.py::test_argument_default - NotImplemented...
+FAILED tests/test_shell_completion.py::test_type_choice - NotImplementedError...
+FAILED tests/test_shell_completion.py::test_choice_special_characters - NotIm...
+FAILED tests/test_shell_completion.py::test_choice_conflicting_prefix - NotIm...
+FAILED tests/test_shell_completion.py::test_option_count - NotImplementedErro...
+FAILED tests/test_shell_completion.py::test_option_optional - NotImplementedE...
+FAILED tests/test_shell_completion.py::test_path_types[type0-file] - NotImple...
+FAILED tests/test_shell_completion.py::test_path_types[type1-file] - NotImple...
+FAILED tests/test_shell_completion.py::test_path_types[type2-dir] - NotImplem...
+FAILED tests/test_shell_completion.py::test_absolute_path - NotImplementedErr...
+FAILED tests/test_shell_completion.py::test_option_flag - NotImplementedError...
+FAILED tests/test_shell_completion.py::test_flag_option_with_nargs_option - N...
+FAILED tests/test_shell_completion.py::test_option_custom - NotImplementedErr...
+FAILED tests/test_shell_completion.py::test_option_multiple - NotImplementedE...
+FAILED tests/test_shell_completion.py::test_option_nargs - NotImplementedErro...
+FAILED tests/test_shell_completion.py::test_argument_nargs - NotImplementedEr...
+FAILED tests/test_shell_completion.py::test_double_dash - NotImplementedError...
+FAILED tests/test_shell_completion.py::test_hidden - NotImplementedError: _is...
+FAILED tests/test_shell_completion.py::test_add_different_name - NotImplement...
+FAILED tests/test_shell_completion.py::test_full_complete[bash-env0-plain,a\nplain,b\n]
+FAILED tests/test_shell_completion.py::test_full_complete[bash-env1-plain,b\n]
+FAILED tests/test_shell_completion.py::test_full_complete[zsh-env2-plain\na\n_\nplain\nb\nbee\n]
+FAILED tests/test_shell_completion.py::test_full_complete[zsh-env3-plain\nb\nbee\n]
+FAILED tests/test_shell_completion.py::test_full_complete[fish-env4-plain,a\nplain,b\tbee\n]
+FAILED tests/test_shell_completion.py::test_full_complete[fish-env5-plain,b\tbee\n]
+FAILED tests/test_shell_completion.py::test_full_complete[fish-env6-plain,b\tbee\n]
+FAILED tests/test_shell_completion.py::test_full_complete[powershell-env7-plain\na\n_\nplain\nb\nbee\n]
+FAILED tests/test_shell_completion.py::test_full_complete[powershell-env8-plain\nb\nbee\n]
+FAILED tests/test_shell_completion.py::test_zsh_full_complete_with_colons[env0-plain\na\n_\nplain\nb\nbee\nplain\nc\\:d\ncee:dee\nplain\nc:e\n_\n]
+FAILED tests/test_shell_completion.py::test_zsh_full_complete_with_colons[env1-plain\nc\\:d\ncee:dee\nplain\nc:e\n_\n]
+FAILED tests/test_shell_completion.py::test_zsh_full_complete_with_colons[env2-plain\nc\\:d\ncee:dee\nplain\nc:e\n_\n]
+FAILED tests/test_shell_completion.py::test_context_settings - AssertionError...
+FAILED tests/test_shell_completion.py::test_choice_case_sensitive[False-expect0]
+FAILED tests/test_shell_completion.py::test_choice_case_sensitive[True-expect1]
+FAILED tests/test_shell_completion.py::test_files_closed - NotImplementedErro...
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test0-less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test0- less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test0- less ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test1-less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test1- less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test1- less ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test2-less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test2- less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test2- less ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test3-less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test3- less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test3- less ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test4-less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test4- less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test4- less ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test7-less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test7- less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test7- less ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test8-less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test8- less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test8- less ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test9-less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test9- less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test9- less ]
+67 failed, 2561 passed, 24 skipped, 31000 deselected, 1 xfailed in 7.63s

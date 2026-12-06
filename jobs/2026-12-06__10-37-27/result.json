@@ -1,19 +1,19 @@
 {
     "id": "06c9448d-0794-46f2-a417-40e4c78a38c4",
     "started_at": "2026-12-06T10:38:20.216751",
-    "updated_at": "2026-12-06T10:41:44.974616Z",
-    "finished_at": null,
+    "updated_at": "2026-12-06T10:42:41.237144",
+    "finished_at": "2026-12-06T10:42:41.237144",
     "n_total_trials": 6,
     "stats": {
-        "n_completed_trials": 4,
+        "n_completed_trials": 6,
         "n_errored_trials": 0,
-        "n_running_trials": 2,
+        "n_running_trials": 0,
         "n_pending_trials": 0,
         "n_cancelled_trials": 0,
         "n_retries": 0,
         "evals": {
             "nop__tasks": {
-                "n_trials": 4,
+                "n_trials": 6,
                 "n_errors": 0,
                 "metrics": [
                     {
@@ -26,26 +26,32 @@
                 "reward_stats": {
                     "reward": {
                         "0.0": [
+                            "click-001-decorators-make-pass-d__gUENMD3",
                             "click-002-termui-impl-progressba__DnJ2MRJ",
                             "click-003-utils--lazyfile-open__wXcKnN4",
                             "click-004-core-command-get-short__JumkMsi",
-                            "click-001-decorators-make-pass-d__gUENMD3"
+                            "click-005-termui-impl--pipepager__am8UbDM",
+                            "click-006-shell-completion--is-i__YPJzzLj"
                         ]
                     },
                     "feature_pass_rate": {
                         "0.0": [
+                            "click-001-decorators-make-pass-d__gUENMD3",
                             "click-002-termui-impl-progressba__DnJ2MRJ",
                             "click-003-utils--lazyfile-open__wXcKnN4",
                             "click-004-core-command-get-short__JumkMsi",
-                            "click-001-decorators-make-pass-d__gUENMD3"
+                            "click-005-termui-impl--pipepager__am8UbDM",
+                            "click-006-shell-completion--is-i__YPJzzLj"
                         ]
                     },
                     "regression_pass_rate": {
                         "1.0": [
+                            "click-001-decorators-make-pass-d__gUENMD3",
                             "click-002-termui-impl-progressba__DnJ2MRJ",
                             "click-003-utils--lazyfile-open__wXcKnN4",
                             "click-004-core-command-get-short__JumkMsi",
-                            "click-001-decorators-make-pass-d__gUENMD3"
+                            "click-005-termui-impl--pipepager__am8UbDM",
+                            "click-006-shell-completion--is-i__YPJzzLj"
                         ]
                     }
                 },
