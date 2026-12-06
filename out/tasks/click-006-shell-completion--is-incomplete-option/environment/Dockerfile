@@ -7,4 +7,4 @@ RUN git clone https://github.com/pallets/click.git . && git checkout 08b803cf32c
 COPY ablate.patch /tmp/ablate.patch
 RUN patch -p1 < /tmp/ablate.patch \
     && rm -rf .git tests docs /tmp/ablate.patch \
-    && pip install --no-cache-dir -e . pytest
+    && pip install --no-cache-dir -e . pytest==9.2.0

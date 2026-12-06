@@ -1,0 +1,4 @@
+.venv-harbor/
+.venv/
+.work/
+__pycache__/

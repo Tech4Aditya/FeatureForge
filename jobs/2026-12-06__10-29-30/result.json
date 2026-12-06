@@ -1,0 +1,66 @@
+{
+    "id": "695cf473-3d24-473c-bc9e-a548b9b8f839",
+    "started_at": "2026-12-06T10:30:10.000954",
+    "updated_at": "2026-12-06T10:35:17.023548",
+    "finished_at": "2026-12-06T10:35:17.023548",
+    "n_total_trials": 6,
+    "stats": {
+        "n_completed_trials": 6,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "oracle__tasks": {
+                "n_trials": 6,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "feature_pass_rate": 1.0,
+                        "regression_pass_rate": 1.0,
+                        "reward": 1.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "click-001-decorators-make-pass-d__Q5siZCD",
+                            "click-002-termui-impl-progressba__cAELsyg",
+                            "click-003-utils--lazyfile-open__RgtUfdA",
+                            "click-004-core-command-get-short__MMPN3tG",
+                            "click-005-termui-impl--pipepager__39dFVN3",
+                            "click-006-shell-completion--is-i__KoDMBCX"
+                        ]
+                    },
+                    "feature_pass_rate": {
+                        "1.0": [
+                            "click-001-decorators-make-pass-d__Q5siZCD",
+                            "click-002-termui-impl-progressba__cAELsyg",
+                            "click-003-utils--lazyfile-open__RgtUfdA",
+                            "click-004-core-command-get-short__MMPN3tG",
+                            "click-005-termui-impl--pipepager__39dFVN3",
+                            "click-006-shell-completion--is-i__KoDMBCX"
+                        ]
+                    },
+                    "regression_pass_rate": {
+                        "1.0": [
+                            "click-001-decorators-make-pass-d__Q5siZCD",
+                            "click-002-termui-impl-progressba__cAELsyg",
+                            "click-003-utils--lazyfile-open__RgtUfdA",
+                            "click-004-core-command-get-short__MMPN3tG",
+                            "click-005-termui-impl--pipepager__39dFVN3",
+                            "click-006-shell-completion--is-i__KoDMBCX"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

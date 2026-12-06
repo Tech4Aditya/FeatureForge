@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "out/tasks/click-005-termui-impl--pipepager",
+        "source": "tasks"
+    },
+    "trial_name": "click-005-termui-impl--pipepager__am8UbDM",
+    "trials_dir": "jobs/2026-12-06__10-37-27",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "06c9448d-0794-46f2-a417-40e4c78a38c4"
+}

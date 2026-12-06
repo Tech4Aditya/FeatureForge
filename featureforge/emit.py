@@ -48,7 +48,7 @@ RUN git clone {url} . && git checkout {sha}
 COPY ablate.patch /tmp/ablate.patch
 RUN patch -p1 < /tmp/ablate.patch \\
     && rm -rf .git tests docs /tmp/ablate.patch \\
-    && pip install --no-cache-dir -e . pytest
+    && pip install --no-cache-dir -e . pytest==9.2.0
 '''
 
 

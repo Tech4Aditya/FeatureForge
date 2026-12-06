@@ -1,0 +1,1289 @@
+........................................................................ [  2%]
+........................................................................ [  5%]
+........................................................................ [  8%]
+........................................................................ [ 10%]
+..................................................x..................... [ 13%]
+........................................................................ [ 16%]
+........................................................................ [ 18%]
+........................................................................ [ 21%]
+........................................................................ [ 24%]
+........................................................................ [ 27%]
+........................................................................ [ 29%]
+........................................................................ [ 32%]
+........................................................................ [ 35%]
+........................................................................ [ 37%]
+........................................................................ [ 40%]
+........................................................................ [ 43%]
+........................................................................ [ 46%]
+........................................................................ [ 48%]
+........................................................................ [ 51%]
+........................................................................ [ 54%]
+........................................................................ [ 56%]
+........................................................................ [ 59%]
+........................................................................ [ 62%]
+..........................................................ssssssssssssss [ 65%]
+sssssss..................ss................FFFFFFFFFFFFFFFFFFFFFFFF..... [ 67%]
+........................................................................ [ 70%]
+........................................................................ [ 73%]
+.......................................................s................ [ 75%]
+........................................................................ [ 78%]
+........FFFFFFFFFFFFFFFFFFFFFFFFFFFFFF............FFFFFFFFFFFFFFFFFFF... [ 81%]
+........................................................................ [ 84%]
+........................................................................ [ 86%]
+........................................................................ [ 89%]
+........................................................................ [ 92%]
+........................................................................ [ 94%]
+........................................................................ [ 97%]
+.............................................................            [100%]
+=================================== FAILURES ===================================
+___ test_get_pager_file_with_real_pager_binary_stream[multiple write sites] ____
+tests/test_termui.py:744: in test_get_pager_file_with_real_pager_binary_stream
+    output = _run_get_pager_file_with_real_pager(
+tests/test_termui.py:694: in _run_get_pager_file_with_real_pager
+    with click.get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+________ test_get_pager_file_with_real_pager_binary_stream[plain text] _________
+tests/test_termui.py:744: in test_get_pager_file_with_real_pager_binary_stream
+    output = _run_get_pager_file_with_real_pager(
+tests/test_termui.py:694: in _run_get_pager_file_with_real_pager
+    with click.get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+________ test_get_pager_file_with_real_pager_binary_stream[strip ansi] _________
+tests/test_termui.py:744: in test_get_pager_file_with_real_pager_binary_stream
+    output = _run_get_pager_file_with_real_pager(
+tests/test_termui.py:694: in _run_get_pager_file_with_real_pager
+    with click.get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______ test_get_pager_file_with_real_pager_binary_stream[preserve ansi] _______
+tests/test_termui.py:744: in test_get_pager_file_with_real_pager_binary_stream
+    output = _run_get_pager_file_with_real_pager(
+tests/test_termui.py:694: in _run_get_pager_file_with_real_pager
+    with click.get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______ test_get_pager_file_with_real_pager_binary_stream[empty string] ________
+tests/test_termui.py:744: in test_get_pager_file_with_real_pager_binary_stream
+    output = _run_get_pager_file_with_real_pager(
+tests/test_termui.py:694: in _run_get_pager_file_with_real_pager
+    with click.get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+___________ test_echo_via_pager_real_pager_handles_ansi[strip ansi] ____________
+tests/test_termui.py:769: in test_echo_via_pager_real_pager_handles_ansi
+    click.echo_via_pager(click.style("hello", fg="red"), color=color)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+__________ test_echo_via_pager_real_pager_handles_ansi[preserve ansi] __________
+tests/test_termui.py:769: in test_echo_via_pager_real_pager_handles_ansi
+    click.echo_via_pager(click.style("hello", fg="red"), color=color)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________ test_pipepager_less_detection_matches_stem[less] _______________
+tests/test_termui.py:801: in test_pipepager_less_detection_matches_stem
+    with click.get_pager_file() as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_____________ test_pipepager_less_detection_matches_stem[less.exe] _____________
+tests/test_termui.py:801: in test_pipepager_less_detection_matches_stem
+    with click.get_pager_file() as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_ test_pipepager_less_detection_matches_stem[upper case stays unmatched on POSIX] _
+tests/test_termui.py:801: in test_pipepager_less_detection_matches_stem
+    with click.get_pager_file() as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_____________ test_pipepager_less_detection_matches_stem[not less] _____________
+tests/test_termui.py:801: in test_pipepager_less_detection_matches_stem
+    with click.get_pager_file() as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+__________ test_pipepager_less_detection_case_insensitive_on_windows ___________
+tests/test_termui.py:820: in test_pipepager_less_detection_case_insensitive_on_windows
+    with click._termui_impl._pipepager(fake_pager, []) as (_, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______ test_pipepager_less_raw_mode_detection[no flags: inject LESS=-R] _______
+tests/test_termui.py:915: in test_pipepager_less_raw_mode_detection
+    with click._termui_impl._pipepager(cmd_path, cmd_parts[1:]) as (_, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_____________ test_pipepager_less_raw_mode_detection[explicit -R] ______________
+tests/test_termui.py:915: in test_pipepager_less_raw_mode_detection
+    with click._termui_impl._pipepager(cmd_path, cmd_parts[1:]) as (_, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_________ test_pipepager_less_raw_mode_detection[bundled short flags] __________
+tests/test_termui.py:915: in test_pipepager_less_raw_mode_detection
+    with click._termui_impl._pipepager(cmd_path, cmd_parts[1:]) as (_, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_____________ test_pipepager_less_raw_mode_detection[LESS env var] _____________
+tests/test_termui.py:915: in test_pipepager_less_raw_mode_detection
+    with click._termui_impl._pipepager(cmd_path, cmd_parts[1:]) as (_, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_____________ test_pipepager_less_raw_mode_detection[long option] ______________
+tests/test_termui.py:915: in test_pipepager_less_raw_mode_detection
+    with click._termui_impl._pipepager(cmd_path, cmd_parts[1:]) as (_, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+____________ test_pipepager_less_raw_mode_detection[unrelated flag] ____________
+tests/test_termui.py:915: in test_pipepager_less_raw_mode_detection
+    with click._termui_impl._pipepager(cmd_path, cmd_parts[1:]) as (_, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_____ test_pipepager_less_raw_mode_detection[long option with r substring] _____
+tests/test_termui.py:915: in test_pipepager_less_raw_mode_detection
+    with click._termui_impl._pipepager(cmd_path, cmd_parts[1:]) as (_, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+___________ test_pipepager_less_raw_mode_detection[filename with R] ____________
+tests/test_termui.py:915: in test_pipepager_less_raw_mode_detection
+    with click._termui_impl._pipepager(cmd_path, cmd_parts[1:]) as (_, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+___________ test_pipepager_less_raw_mode_detection[filename with r] ____________
+tests/test_termui.py:915: in test_pipepager_less_raw_mode_detection
+    with click._termui_impl._pipepager(cmd_path, cmd_parts[1:]) as (_, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_ test_pipepager_less_raw_mode_detection[option terminator shields filenames] __
+tests/test_termui.py:915: in test_pipepager_less_raw_mode_detection
+    with click._termui_impl._pipepager(cmd_path, cmd_parts[1:]) as (_, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+________ test_pipepager_less_raw_mode_detection[long option with value] ________
+tests/test_termui.py:915: in test_pipepager_less_raw_mode_detection
+    with click._termui_impl._pipepager(cmd_path, cmd_parts[1:]) as (_, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+___________ test_pipepager_less_raw_mode_detection[unparsable LESS] ____________
+tests/test_termui.py:915: in test_pipepager_less_raw_mode_detection
+    with click._termui_impl._pipepager(cmd_path, cmd_parts[1:]) as (_, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+________________________ test_echo_via_pager[test0-cat] ________________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test0-cat ] ________________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test0- cat ] _______________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test0-less] ________________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Plain string argument'
+E   assert '' == 'just text\n'
+E     
+E     - just text
+_______________________ test_echo_via_pager[test0- less] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Plain string argument'
+E   assert '' == 'just text\n'
+E     
+E     - just text
+______________________ test_echo_via_pager[test0- less ] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Plain string argument'
+E   assert '' == 'just text\n'
+E     
+E     - just text
+________________________ test_echo_via_pager[test1-cat] ________________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test1-cat ] ________________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test1- cat ] _______________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test1-less] ________________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Iterable argument'
+E   assert '' == 'iterable\n'
+E     
+E     - iterable
+_______________________ test_echo_via_pager[test1- less] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Iterable argument'
+E   assert '' == 'iterable\n'
+E     
+E     - iterable
+______________________ test_echo_via_pager[test1- less ] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Iterable argument'
+E   assert '' == 'iterable\n'
+E     
+E     - iterable
+________________________ test_echo_via_pager[test2-cat] ________________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test2-cat ] ________________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test2- cat ] _______________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test2-less] ________________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Generator function argument'
+E   assert '' == 'abcabc\n'
+E     
+E     - abcabc
+_______________________ test_echo_via_pager[test2- less] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Generator function argument'
+E   assert '' == 'abcabc\n'
+E     
+E     - abcabc
+______________________ test_echo_via_pager[test2- less ] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Generator function argument'
+E   assert '' == 'abcabc\n'
+E     
+E     - abcabc
+________________________ test_echo_via_pager[test3-cat] ________________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test3-cat ] ________________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test3- cat ] _______________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test3-less] ________________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'String generator argument'
+E   assert '' == 'abcabc\n'
+E     
+E     - abcabc
+_______________________ test_echo_via_pager[test3- less] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'String generator argument'
+E   assert '' == 'abcabc\n'
+E     
+E     - abcabc
+______________________ test_echo_via_pager[test3- less ] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'String generator argument'
+E   assert '' == 'abcabc\n'
+E     
+E     - abcabc
+________________________ test_echo_via_pager[test4-cat] ________________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test4-cat ] ________________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test4- cat ] _______________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test4-less] ________________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Number generator expression argument'
+E   assert '' == '012345\n'
+E     
+E     - 012345
+_______________________ test_echo_via_pager[test4- less] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Number generator expression argument'
+E   assert '' == '012345\n'
+E     
+E     - 012345
+______________________ test_echo_via_pager[test4- less ] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Number generator expression argument'
+E   assert '' == '012345\n'
+E     
+E     - 012345
+________________________ test_echo_via_pager[test7-cat] ________________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test7-cat ] ________________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test7- cat ] _______________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test7-less] ________________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Keyboard interrupt should not terminate the pager'
+E   assert '' == 'output_befor...ard_interrupt'
+E     
+E     - output_before_keyboard_interrupt
+_______________________ test_echo_via_pager[test7- less] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Keyboard interrupt should not terminate the pager'
+E   assert '' == 'output_befor...ard_interrupt'
+E     
+E     - output_before_keyboard_interrupt
+______________________ test_echo_via_pager[test7- less ] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Keyboard interrupt should not terminate the pager'
+E   assert '' == 'output_befor...ard_interrupt'
+E     
+E     - output_before_keyboard_interrupt
+________________________ test_echo_via_pager[test8-cat] ________________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test8-cat ] ________________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test8- cat ] _______________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test8-less] ________________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Writing to stdout during generator execution'
+E   assert '' == 'testtest\n'
+E     
+E     - testtest
+_______________________ test_echo_via_pager[test8- less] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Writing to stdout during generator execution'
+E   assert '' == 'testtest\n'
+E     
+E     - testtest
+______________________ test_echo_via_pager[test8- less ] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Writing to stdout during generator execution'
+E   assert '' == 'testtest\n'
+E     
+E     - testtest
+________________________ test_echo_via_pager[test9-cat] ________________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test9-cat ] ________________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test9- cat ] _______________________
+tests/test_utils/test_echo_via_pager.py:176: in test_echo_via_pager
+    click.echo_via_pager(test_input)
+src/click/termui.py:393: in echo_via_pager
+    with get_pager_file(color=color) as pager:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+src/click/_termui_impl.py:505: in get_pager_file
+    with _pager_contextmanager(color=color) as (stream, color):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:491: in _pager_contextmanager
+    return _pipepager(cmd_path, cmd_params, color)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:301: in helper
+    return _GeneratorContextManager(func, args, kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/usr/local/lib/python3.12/contextlib.py:105: in __init__
+    self.gen = func(*args, **kwds)
+               ^^^^^^^^^^^^^^^^^^^
+src/click/_termui_impl.py:558: in _pipepager
+    raise NotImplementedError("_pipepager has been removed; implement it")
+E   NotImplementedError: _pipepager has been removed; implement it
+_______________________ test_echo_via_pager[test9-less] ________________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Writing to stderr during generator execution'
+E   assert '' == 'testtest\n'
+E     
+E     - testtest
+_______________________ test_echo_via_pager[test9- less] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Writing to stderr during generator execution'
+E   assert '' == 'testtest\n'
+E     
+E     - testtest
+______________________ test_echo_via_pager[test9- less ] _______________________
+tests/test_utils/test_echo_via_pager.py:182: in test_echo_via_pager
+    assert pager == expected_pager, (
+E   AssertionError: Unexpected pager output in test case 'Writing to stderr during generator execution'
+E   assert '' == 'testtest\n'
+E     
+E     - testtest
+_________________ test_echo_via_pager_yields_before_exception __________________
+tests/test_utils/test_echo_via_pager.py:219: in test_echo_via_pager_yields_before_exception
+    pytest.raises(RuntimeError, match="This is a test."),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AssertionError: Regex pattern did not match.
+E     Expected regex: 'This is a test.'
+E     Actual message: '_pipepager has been removed; implement it'
+=========================== short test summary info ============================
+FAILED tests/test_termui.py::test_get_pager_file_with_real_pager_binary_stream[multiple write sites]
+FAILED tests/test_termui.py::test_get_pager_file_with_real_pager_binary_stream[plain text]
+FAILED tests/test_termui.py::test_get_pager_file_with_real_pager_binary_stream[strip ansi]
+FAILED tests/test_termui.py::test_get_pager_file_with_real_pager_binary_stream[preserve ansi]
+FAILED tests/test_termui.py::test_get_pager_file_with_real_pager_binary_stream[empty string]
+FAILED tests/test_termui.py::test_echo_via_pager_real_pager_handles_ansi[strip ansi]
+FAILED tests/test_termui.py::test_echo_via_pager_real_pager_handles_ansi[preserve ansi]
+FAILED tests/test_termui.py::test_pipepager_less_detection_matches_stem[less]
+FAILED tests/test_termui.py::test_pipepager_less_detection_matches_stem[less.exe]
+FAILED tests/test_termui.py::test_pipepager_less_detection_matches_stem[upper case stays unmatched on POSIX]
+FAILED tests/test_termui.py::test_pipepager_less_detection_matches_stem[not less]
+FAILED tests/test_termui.py::test_pipepager_less_detection_case_insensitive_on_windows
+FAILED tests/test_termui.py::test_pipepager_less_raw_mode_detection[no flags: inject LESS=-R]
+FAILED tests/test_termui.py::test_pipepager_less_raw_mode_detection[explicit -R]
+FAILED tests/test_termui.py::test_pipepager_less_raw_mode_detection[bundled short flags]
+FAILED tests/test_termui.py::test_pipepager_less_raw_mode_detection[LESS env var]
+FAILED tests/test_termui.py::test_pipepager_less_raw_mode_detection[long option]
+FAILED tests/test_termui.py::test_pipepager_less_raw_mode_detection[unrelated flag]
+FAILED tests/test_termui.py::test_pipepager_less_raw_mode_detection[long option with r substring]
+FAILED tests/test_termui.py::test_pipepager_less_raw_mode_detection[filename with R]
+FAILED tests/test_termui.py::test_pipepager_less_raw_mode_detection[filename with r]
+FAILED tests/test_termui.py::test_pipepager_less_raw_mode_detection[option terminator shields filenames]
+FAILED tests/test_termui.py::test_pipepager_less_raw_mode_detection[long option with value]
+FAILED tests/test_termui.py::test_pipepager_less_raw_mode_detection[unparsable LESS]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test0-cat]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test0-cat ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test0- cat ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test0-less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test0- less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test0- less ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test1-cat]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test1-cat ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test1- cat ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test1-less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test1- less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test1- less ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test2-cat]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test2-cat ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test2- cat ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test2-less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test2- less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test2- less ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test3-cat]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test3-cat ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test3- cat ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test3-less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test3- less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test3- less ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test4-cat]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test4-cat ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test4- cat ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test4-less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test4- less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test4- less ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test7-cat]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test7-cat ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test7- cat ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test7-less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test7- less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test7- less ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test8-cat]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test8-cat ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test8- cat ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test8-less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test8- less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test8- less ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test9-cat]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test9-cat ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test9- cat ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test9-less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test9- less]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager[test9- less ]
+FAILED tests/test_utils/test_echo_via_pager.py::test_echo_via_pager_yields_before_exception
+73 failed, 2555 passed, 24 skipped, 31000 deselected, 1 xfailed in 7.90s

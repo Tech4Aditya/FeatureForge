@@ -36,7 +36,7 @@ def find(repo: Path, cov, min_lines=5, min_doc_words=12, test_range=(3, 150)):
     for py in sorted((repo / "src" / "click").glob("*.py")):
         if py.name.startswith("__"):
             continue
-        rel = str(py.relative_to(repo))
+        rel = py.relative_to(repo).as_posix()
         src = py.read_text()
         lines = src.splitlines()
         tree = ast.parse(src)

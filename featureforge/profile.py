@@ -25,7 +25,7 @@ def line_to_tests(repo: Path, work: Path):
     data.read()
     out = {}
     for f in data.measured_files():
-        rel = os.path.relpath(f, repo)
+        rel = Path(os.path.relpath(f, repo)).as_posix()
         if not rel.startswith("src/click") or "/__" in rel:
             continue
         m = defaultdict(set)
