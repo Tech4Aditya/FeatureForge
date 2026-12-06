@@ -1,0 +1,22 @@
+--- a/src/click/utils.py
++++ b/src/click/utils.py
+@@ -151,18 +151,7 @@
+         a :exc:`FileError`.  Not handling this error will produce an error
+         that Click shows.
+         """
+-        if self._f is not None:
+-            return self._f
+-        try:
+-            rv, self.should_close = open_stream(
+-                self.name, self.mode, self.encoding, self.errors, atomic=self.atomic
+-            )
+-        except OSError as e:
+-            from .exceptions import FileError
+-
+-            raise FileError(self.name, hint=e.strerror) from e
+-        self._f = rv
+-        return rv
++        raise NotImplementedError("_LazyFile.open has been removed; implement it")
+ 
+     def close(self) -> None:
+         """Closes the underlying file, no matter what."""

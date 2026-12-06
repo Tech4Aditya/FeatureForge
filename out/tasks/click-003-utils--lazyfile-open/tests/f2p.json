@@ -1,0 +1,7 @@
+[
+"tests/test_arguments.py::test_file_args",
+"tests/test_arguments.py::test_file_atomics",
+"tests/test_basic.py::test_file_option",
+"tests/test_termui.py::test_file_prompt_default_format[file_kwargs2]",
+"tests/test_utils/test_LazyFile.py::test_iter_lazyfile"
+]

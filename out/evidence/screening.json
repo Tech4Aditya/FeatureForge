@@ -1,0 +1,342 @@
+[
+  {
+    "id": "utils._LazyFile.open",
+    "file": "src/click/utils.py",
+    "n_lines": 12,
+    "tier": "medium",
+    "covering_tests": 6,
+    "f2p": 5,
+    "p2p": 2599,
+    "mutants_total": 4,
+    "mutants_killed": 4,
+    "survivors": [],
+    "status": "accepted",
+    "task": "click-003-utils--lazyfile-open"
+  },
+  {
+    "id": "utils.open_file",
+    "file": "src/click/utils.py",
+    "n_lines": 11,
+    "tier": "easy",
+    "covering_tests": 10,
+    "f2p": 10,
+    "p2p": 2594,
+    "mutants_total": 5,
+    "mutants_killed": 4,
+    "survivors": [
+      "L414: return None"
+    ],
+    "status": "accepted"
+  },
+  {
+    "id": "_termui_impl._tempfilepager",
+    "file": "src/click/_termui_impl.py",
+    "n_lines": 22,
+    "tier": "medium",
+    "covering_tests": 7,
+    "f2p": 7,
+    "p2p": 2597,
+    "mutants_total": 1,
+    "mutants_killed": 1,
+    "survivors": [],
+    "status": "accepted"
+  },
+  {
+    "id": "types.Choice.get_invalid_choice_message",
+    "file": "src/click/types.py",
+    "n_lines": 6,
+    "tier": "easy",
+    "covering_tests": 19,
+    "f2p": 17,
+    "p2p": 2587,
+    "mutants_total": 1,
+    "mutants_killed": 1,
+    "survivors": [],
+    "status": "accepted"
+  },
+  {
+    "id": "_termui_impl.get_pager_file",
+    "file": "src/click/_termui_impl.py",
+    "n_lines": 11,
+    "tier": "easy",
+    "covering_tests": 90,
+    "f2p": 54,
+    "p2p": 2550,
+    "mutants_total": 0,
+    "mutants_killed": 0,
+    "survivors": [],
+    "status": "rejected: weak feature tests (killed 0/0 mutants)"
+  },
+  {
+    "id": "shell_completion._is_incomplete_argument",
+    "file": "src/click/shell_completion.py",
+    "n_lines": 13,
+    "tier": "medium",
+    "covering_tests": 31,
+    "f2p": 31,
+    "p2p": 2573,
+    "mutants_total": 12,
+    "mutants_killed": 10,
+    "survivors": [
+      "L650: flip comparison",
+      "L650: int+1"
+    ],
+    "status": "accepted"
+  },
+  {
+    "id": "decorators.custom_version_option",
+    "file": "src/click/decorators.py",
+    "n_lines": 17,
+    "tier": "medium",
+    "covering_tests": 3,
+    "f2p": 3,
+    "p2p": 2601,
+    "mutants_total": 9,
+    "mutants_killed": 6,
+    "survivors": [
+      "L590: flip bool",
+      "L591: flip bool",
+      "L580: swap and/or"
+    ],
+    "status": "accepted"
+  },
+  {
+    "id": "_termui_impl._pipepager",
+    "file": "src/click/_termui_impl.py",
+    "n_lines": 73,
+    "tier": "hard",
+    "covering_tests": 55,
+    "f2p": 49,
+    "p2p": 2555,
+    "mutants_total": 12,
+    "mutants_killed": 11,
+    "survivors": [
+      "L590: flip bool"
+    ],
+    "status": "accepted",
+    "task": "click-005-termui-impl--pipepager"
+  },
+  {
+    "id": "decorators.pass_context",
+    "file": "src/click/decorators.py",
+    "n_lines": 5,
+    "tier": "easy",
+    "covering_tests": 73,
+    "f2p": 73,
+    "p2p": 2531,
+    "status": "rejected: 73 feature tests outside [3,60]"
+  },
+  {
+    "id": "utils.format_filename",
+    "file": "src/click/utils.py",
+    "n_lines": 13,
+    "tier": "medium",
+    "covering_tests": 14,
+    "f2p": 14,
+    "p2p": 2590,
+    "mutants_total": 3,
+    "mutants_killed": 3,
+    "survivors": [],
+    "status": "accepted"
+  },
+  {
+    "id": "decorators.group",
+    "file": "src/click/decorators.py",
+    "n_lines": 7,
+    "tier": "easy",
+    "covering_tests": 64,
+    "f2p": 63,
+    "p2p": 2541,
+    "status": "rejected: 63 feature tests outside [3,60]"
+  },
+  {
+    "id": "types.Choice.convert",
+    "file": "src/click/types.py",
+    "n_lines": 15,
+    "tier": "medium",
+    "covering_tests": 26,
+    "f2p": 19,
+    "p2p": 2585,
+    "mutants_total": 2,
+    "mutants_killed": 2,
+    "survivors": [],
+    "status": "accepted"
+  },
+  {
+    "id": "termui.echo_via_pager",
+    "file": "src/click/termui.py",
+    "n_lines": 18,
+    "tier": "medium",
+    "covering_tests": 71,
+    "f2p": 35,
+    "p2p": 2569,
+    "mutants_total": 2,
+    "mutants_killed": 2,
+    "survivors": [],
+    "status": "accepted"
+  },
+  {
+    "id": "core.Command.get_short_help_str",
+    "file": "src/click/core.py",
+    "n_lines": 11,
+    "tier": "easy",
+    "covering_tests": 31,
+    "f2p": 30,
+    "p2p": 2574,
+    "mutants_total": 4,
+    "mutants_killed": 4,
+    "survivors": [],
+    "status": "accepted",
+    "task": "click-004-core-command-get-short-help-str"
+  },
+  {
+    "id": "core.Option.prompt_for_value",
+    "file": "src/click/core.py",
+    "n_lines": 42,
+    "tier": "hard",
+    "covering_tests": 101,
+    "f2p": 99,
+    "p2p": 2505,
+    "status": "rejected: 99 feature tests outside [3,60]"
+  },
+  {
+    "id": "_termui_impl.ProgressBar.update",
+    "file": "src/click/_termui_impl.py",
+    "n_lines": 9,
+    "tier": "easy",
+    "covering_tests": 19,
+    "f2p": 17,
+    "p2p": 2587,
+    "mutants_total": 5,
+    "mutants_killed": 5,
+    "survivors": [],
+    "status": "accepted",
+    "task": "click-002-termui-impl-progressbar-update"
+  },
+  {
+    "id": "testing.CliRunner.isolated_filesystem",
+    "file": "src/click/testing.py",
+    "n_lines": 26,
+    "tier": "medium",
+    "covering_tests": 3,
+    "f2p": 3,
+    "p2p": 2601,
+    "mutants_total": 3,
+    "mutants_killed": 2,
+    "survivors": [
+      "L822: int+1"
+    ],
+    "status": "accepted"
+  },
+  {
+    "id": "types.Choice._normalized_mapping",
+    "file": "src/click/types.py",
+    "n_lines": 7,
+    "tier": "easy",
+    "covering_tests": 56,
+    "f2p": 48,
+    "p2p": 2556,
+    "mutants_total": 1,
+    "mutants_killed": 1,
+    "survivors": [],
+    "status": "accepted"
+  },
+  {
+    "id": "decorators.make_pass_decorator",
+    "file": "src/click/decorators.py",
+    "n_lines": 23,
+    "tier": "medium",
+    "covering_tests": 5,
+    "f2p": 5,
+    "p2p": 2599,
+    "mutants_total": 6,
+    "mutants_killed": 6,
+    "survivors": [],
+    "status": "accepted",
+    "task": "click-001-decorators-make-pass-decorator"
+  },
+  {
+    "id": "decorators.version_option",
+    "file": "src/click/decorators.py",
+    "n_lines": 78,
+    "tier": "hard",
+    "covering_tests": 3,
+    "f2p": 3,
+    "p2p": 2601,
+    "mutants_total": 12,
+    "mutants_killed": 5,
+    "survivors": [
+      "L548: flip bool",
+      "L478: flip comparison",
+      "L489: negate if",
+      "L506: swap and/or",
+      "L493: int+1",
+      "L503: flip comparison",
+      "L492: negate if"
+    ],
+    "status": "rejected: weak feature tests (killed 5/12 mutants)"
+  },
+  {
+    "id": "shell_completion._resolve_context",
+    "file": "src/click/shell_completion.py",
+    "n_lines": 45,
+    "tier": "hard",
+    "covering_tests": 47,
+    "f2p": 47,
+    "p2p": 2557,
+    "mutants_total": 12,
+    "mutants_killed": 9,
+    "survivors": [
+      "L731: return None",
+      "L705: flip bool",
+      "L738: flip bool"
+    ],
+    "status": "accepted"
+  },
+  {
+    "id": "shell_completion._is_incomplete_option",
+    "file": "src/click/shell_completion.py",
+    "n_lines": 17,
+    "tier": "medium",
+    "covering_tests": 43,
+    "f2p": 43,
+    "p2p": 2561,
+    "mutants_total": 12,
+    "mutants_killed": 11,
+    "survivors": [
+      "L676: return None"
+    ],
+    "status": "accepted",
+    "task": "click-006-shell-completion--is-incomplete-option"
+  },
+  {
+    "id": "core.Group.result_callback",
+    "file": "src/click/core.py",
+    "n_lines": 16,
+    "tier": "medium",
+    "covering_tests": 5,
+    "f2p": 5,
+    "p2p": 2599,
+    "mutants_total": 7,
+    "mutants_killed": 4,
+    "survivors": [
+      "L1978: return None",
+      "L1971: return None",
+      "L1975: return None"
+    ],
+    "status": "accepted"
+  },
+  {
+    "id": "shell_completion.FishComplete.format_completion",
+    "file": "src/click/shell_completion.py",
+    "n_lines": 9,
+    "tier": "easy",
+    "covering_tests": 4,
+    "f2p": 4,
+    "p2p": 2600,
+    "mutants_total": 3,
+    "mutants_killed": 3,
+    "survivors": [],
+    "status": "accepted"
+  }
+]

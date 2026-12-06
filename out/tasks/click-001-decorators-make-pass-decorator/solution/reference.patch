@@ -1,0 +1,33 @@
+--- a/src/click/decorators.py
++++ b/src/click/decorators.py
+@@ -68,7 +68,29 @@
+     :param ensure: if set to `True`, a new object will be created and
+                    remembered on the context if it's not there yet.
+     """
+-    raise NotImplementedError("make_pass_decorator has been removed; implement it")
++
++    def decorator(f: t.Callable[t.Concatenate[T, P], R]) -> t.Callable[P, R]:
++        def new_func(*args: P.args, **kwargs: P.kwargs) -> R:
++            ctx = get_current_context()
++
++            obj: T | None
++            if ensure:
++                obj = ctx.ensure_object(object_type)
++            else:
++                obj = ctx.find_object(object_type)
++
++            if obj is None:
++                raise RuntimeError(
++                    "Managed to invoke callback without a context"
++                    f" object of type {object_type.__name__!r}"
++                    " existing."
++                )
++
++            return ctx.invoke(f, obj, *args, **kwargs)
++
++        return update_wrapper(new_func, f)
++
++    return decorator
+ 
+ 
+ def pass_meta_key(

@@ -1,0 +1,23 @@
+schema_version = "1.4"
+
+[metadata]
+difficulty = "medium"
+category = "software-engineering"
+tags = ["python", "click", "feature-implementation", "feature-ablation"]
+source_repo = "https://github.com/pallets/click.git"
+baseline_commit = "08b803cf32ceb2ae6a772c62d5da42757a897d44"
+target = "src/click/decorators.py::make_pass_decorator"
+generator = "featureforge 0.1.0"
+n_feature_tests = 5
+n_regression_tests = 2599
+mutants_killed = 6
+mutants_total = 6
+
+[verifier]
+timeout_sec = 900.0
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+build_timeout_sec = 600.0

@@ -1,0 +1,146 @@
+[
+  {
+    "task": "click-001-decorators-make-pass-decorator",
+    "structure_errors": [],
+    "ablate_patch_applies": true,
+    "agent_view_clean": true,
+    "nop": {
+      "reward": 0.0,
+      "feature_pass_rate": 0.0,
+      "regression_pass_rate": 1.0
+    },
+    "solve_exit": 0,
+    "oracle": {
+      "reward": 1.0,
+      "feature_pass_rate": 1.0,
+      "regression_pass_rate": 1.0
+    },
+    "oracle_rerun": {
+      "reward": 1.0,
+      "feature_pass_rate": 1.0,
+      "regression_pass_rate": 1.0
+    },
+    "deterministic": true,
+    "pass": true
+  },
+  {
+    "task": "click-002-termui-impl-progressbar-update",
+    "structure_errors": [],
+    "ablate_patch_applies": true,
+    "agent_view_clean": true,
+    "nop": {
+      "reward": 0.0,
+      "feature_pass_rate": 0.0,
+      "regression_pass_rate": 1.0
+    },
+    "solve_exit": 0,
+    "oracle": {
+      "reward": 1.0,
+      "feature_pass_rate": 1.0,
+      "regression_pass_rate": 1.0
+    },
+    "oracle_rerun": {
+      "reward": 1.0,
+      "feature_pass_rate": 1.0,
+      "regression_pass_rate": 1.0
+    },
+    "deterministic": true,
+    "pass": true
+  },
+  {
+    "task": "click-003-utils--lazyfile-open",
+    "structure_errors": [],
+    "ablate_patch_applies": true,
+    "agent_view_clean": true,
+    "nop": {
+      "reward": 0.0,
+      "feature_pass_rate": 0.0,
+      "regression_pass_rate": 1.0
+    },
+    "solve_exit": 0,
+    "oracle": {
+      "reward": 1.0,
+      "feature_pass_rate": 1.0,
+      "regression_pass_rate": 1.0
+    },
+    "oracle_rerun": {
+      "reward": 1.0,
+      "feature_pass_rate": 1.0,
+      "regression_pass_rate": 1.0
+    },
+    "deterministic": true,
+    "pass": true
+  },
+  {
+    "task": "click-004-core-command-get-short-help-str",
+    "structure_errors": [],
+    "ablate_patch_applies": true,
+    "agent_view_clean": true,
+    "nop": {
+      "reward": 0.0,
+      "feature_pass_rate": 0.0,
+      "regression_pass_rate": 1.0
+    },
+    "solve_exit": 0,
+    "oracle": {
+      "reward": 1.0,
+      "feature_pass_rate": 1.0,
+      "regression_pass_rate": 1.0
+    },
+    "oracle_rerun": {
+      "reward": 1.0,
+      "feature_pass_rate": 1.0,
+      "regression_pass_rate": 1.0
+    },
+    "deterministic": true,
+    "pass": true
+  },
+  {
+    "task": "click-005-termui-impl--pipepager",
+    "structure_errors": [],
+    "ablate_patch_applies": true,
+    "agent_view_clean": true,
+    "nop": {
+      "reward": 0.0,
+      "feature_pass_rate": 0.0,
+      "regression_pass_rate": 1.0
+    },
+    "solve_exit": 0,
+    "oracle": {
+      "reward": 1.0,
+      "feature_pass_rate": 1.0,
+      "regression_pass_rate": 1.0
+    },
+    "oracle_rerun": {
+      "reward": 1.0,
+      "feature_pass_rate": 1.0,
+      "regression_pass_rate": 1.0
+    },
+    "deterministic": true,
+    "pass": true
+  },
+  {
+    "task": "click-006-shell-completion--is-incomplete-option",
+    "structure_errors": [],
+    "ablate_patch_applies": true,
+    "agent_view_clean": true,
+    "nop": {
+      "reward": 0.0,
+      "feature_pass_rate": 0.0,
+      "regression_pass_rate": 1.0
+    },
+    "solve_exit": 0,
+    "oracle": {
+      "reward": 1.0,
+      "feature_pass_rate": 1.0,
+      "regression_pass_rate": 1.0
+    },
+    "oracle_rerun": {
+      "reward": 1.0,
+      "feature_pass_rate": 1.0,
+      "regression_pass_rate": 1.0
+    },
+    "deterministic": true,
+    "pass": true
+  }
+]
